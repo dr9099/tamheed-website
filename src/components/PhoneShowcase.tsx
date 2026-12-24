@@ -34,7 +34,7 @@ export function PhoneShowcase() {
           <p className="font-display font-bold text-xs text-brand-petrol">
             كل ثانية بتفرق
           </p>
-          <p className="text-[11px] text-ink-muted">أتمتة عمليات مكتبك</p>
+          <p className="text-[11px] text-ink-muted">أتمتة قسم العمرة</p>
         </div>
       </div>
 
@@ -45,7 +45,7 @@ export function PhoneShowcase() {
         </span>
         <div className="leading-tight">
           <p className="font-display font-bold text-xs">
-            تمت أتمتة العملية بنجاح
+            تمت أتمتة المعاملة بنجاح
           </p>
           <p className="text-[11px] text-brand-mint">بلمسة زر واحدة</p>
         </div>
@@ -118,7 +118,7 @@ export function PhoneShowcase() {
             </span>
             <span className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/18 px-3 py-1 text-[11px] font-medium backdrop-blur-sm">
               <Sparkles className="w-3 h-3" />
-              أتمتة مكاتب السفريات بلمسة زر
+              أتمتة قسم العمرة بلمسة زر
             </span>
           </div>
 
@@ -131,7 +131,7 @@ export function PhoneShowcase() {
                 </span>
                 <div className="min-w-0">
                   <p className="font-display font-bold text-xs text-brand-petrol">
-                    لوحة عمليات المكتب
+                    لوحة قسم العمرة
                   </p>
                   <p className="text-[11px] text-ink-muted">
                     مزامنة Desktop و Android
@@ -150,7 +150,7 @@ export function PhoneShowcase() {
             <div className="mt-3 flex items-center justify-between text-[11px] text-ink-muted">
               <span className="inline-flex items-center gap-1 font-medium text-brand-deep">
                 <ShieldCheck className="w-3.5 h-3.5 text-brand" />
-                إنجاز تلقائي للطلبات
+                إنجاز تلقائي لمعاملات العمرة
               </span>
               <span className="font-display font-bold text-brand-petrol">
                 100%

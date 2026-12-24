@@ -28,21 +28,21 @@ export const dynamic = "force-dynamic";
 const FEATURES = [
   {
     icon: Zap,
-    title: "أتمتة عمليات المكتب بلمسة زر",
+    title: "أتمتة معاملات العمرة بلمسة زر",
     description:
-      "وداعاً للإدخال المتكرر والإجراءات البطيئة. أنجز مهام مكتب السفريات اليومية بسرعة ودقة من واجهة واحدة بسيطة وذكية.",
+      "وداعاً للإدخال اليدوي المتكرر في مواسم الضغط. أنجز إجراءات وطلبات قسم العمرة بسرعة وانسيابية من واجهة واحدة بسيطة وذكية.",
   },
   {
     icon: Clock3,
-    title: "كل ثانية بتفرق في شغلك",
+    title: "كل ثانية بتفرق في مواسم العمرة",
     description:
-      "مصمم ليختصر وقتك ووقت فريقك، ويرفع سرعة الاستجابة لإنجاز المعاملات دون أخطاء يدوية أو تأخير.",
+      "مصمم ليختصر وقتك ووقت موظفيك، ويرفع سرعة إنجاز معاملات العمرة بدقة عالية دون أخطاء يدوية أو تأخير.",
   },
   {
     icon: MonitorSmartphone,
     title: "مرونة Desktop في المكتب و Android معك",
     description:
-      "اعمل بكفاءة كاملة عبر نسخة سطح المكتب داخل مكتبك، وتابع عملياتك بكل سلاسة من هاتف الأندرويد أينما كنت.",
+      "أدر عمليات قسم العمرة بكفاءة كاملة من كمبيوتر المكتب، وتابع شغلك بكل سلاسة من هاتف الأندرويد أينما كنت.",
   },
 ];
 
@@ -61,9 +61,9 @@ const STEPS = [
   },
   {
     number: "03",
-    title: "أتمت أعمال مكتبك بلمسة واحدة",
+    title: "أتمت معاملات العمرة بلمسة واحدة",
     description:
-      "ابدأ فوراً في تسريع معاملات مكتب السفريات وتوفير وقت فريقك بتجربة عربية سلسة وموثوقة.",
+      "ابدأ فوراً في تسريع إجراءات قسم العمرة وتوفير وقت فريقك بتجربة عربية سلسة وموثوقة.",
   },
 ];
 
@@ -175,11 +175,11 @@ export default function HomePage() {
               <div className="lg:col-span-7 animate-fade-up text-center lg:text-right flex flex-col items-center lg:items-start">
                 <span className="inline-flex items-center gap-2 rounded-full border border-brand/25 bg-brand-surface px-4 py-1.5 text-sm font-display font-bold text-brand-deep shadow-sm">
                   <Building2 className="w-4 h-4 text-brand" />
-                  <span>مخصص لأصحاب مكاتب السفريات</span>
+                  <span>مخصص لمكاتب السفريات — قسم العمرة</span>
                 </span>
 
                 <h1 className="mt-6 font-display font-extrabold text-3xl sm:text-[2.75rem] lg:text-[3.05rem] leading-[1.24] tracking-tight text-brand-petrol">
-                  تمهيد.. أتمتة عمل مكتبك
+                  تمهيد.. أتمتة قسم العمرة
                   <span className="block mt-2.5">
                     <span className="relative inline-block px-4 py-1 rounded-2xl bg-brand/15 text-brand-deep ring-1 ring-brand/25">
                       بلمسة زر
@@ -188,9 +188,9 @@ export default function HomePage() {
                 </h1>
 
                 <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-ink-muted">
-                  كل ثانية بتفرق في مكتب السفريات. أتمت الإجراءات اليومية، اختصر
-                  وقت فريقك وجهده، وأنجز معاملاتك بدقة عالية من تطبيق سطح المكتب
-                  أو هاتف الأندرويد.
+                  كل ثانية بتفرق في موسم العمرة. أتمت إجراءات ومعاملات قسم
+                  العمرة في مكتبك، اختصر الجهد والوقت على فريقك، وأنجز طلباتك
+                  بدقة وسرعة من تطبيق سطح المكتب أو هاتف الأندرويد.
                 </p>
 
                 <div className="mt-8 w-full flex flex-col items-center lg:items-start gap-4">
@@ -215,7 +215,7 @@ export default function HomePage() {
                 <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs sm:text-sm font-medium text-brand-deep">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 border border-brand/15 shadow-sm">
                     <Building2 className="w-3.5 h-3.5 text-brand" />
-                    مخصص لمكاتب السفريات
+                    مخصص لقسم العمرة
                   </span>
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 border border-brand/15 shadow-sm">
                     <MonitorSmartphone className="w-3.5 h-3.5 text-brand" />
@@ -223,7 +223,7 @@ export default function HomePage() {
                   </span>
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 border border-brand/15 shadow-sm">
                     <ShieldCheck className="w-3.5 h-3.5 text-brand" />
-                    أتمتة سريعة وآمنة
+                    سرعة ودقة عالية
                   </span>
                 </div>
               </div>
@@ -247,11 +247,11 @@ export default function HomePage() {
                 لماذا تمهيد؟
               </span>
               <h2 className="mt-4 font-display font-extrabold text-3xl sm:text-4xl text-brand-petrol tracking-tight">
-                مصمم خصيصاً لسرعة ودقة مكاتب السفريات
+                مصمم خصيصاً لسرعة ودقة قسم العمرة
               </h2>
               <p className="mt-3 text-base text-ink-muted leading-relaxed">
-                ببساطة، أناقة، وذكاء — أداة عملية تضع الأتمتة بين يدي فريق
-                مكتبك بدون أي خطوات معقدة.
+                ببساطة، أناقة، وذكاء — أداة عملية تضع أتمتة معاملات العمرة بين
+                يدي فريق مكتبك بدون أي خطوات معقدة.
               </p>
             </div>
 
@@ -289,11 +289,11 @@ export default function HomePage() {
                   كيف يعمل تمهيد؟
                 </span>
                 <h2 className="mt-4 font-display font-extrabold text-3xl sm:text-4xl text-brand-petrol tracking-tight">
-                  ثلاث خطوات وتبدأ أتمتة مكتبك
+                  ثلاث خطوات وتبدأ أتمتة قسم العمرة
                 </h2>
                 <p className="mt-3 text-base text-ink-muted leading-relaxed max-w-xl">
-                  سواء كنت تعمل من جهاز الكمبيوتر في المكتب أو من هاتف الأندرويد،
-                  تمهيد يختصر عليك الوقت والجهد في كل عملية.
+                  سواء كنت تعمل من جهاز الكمبيوتر في مكتب السفريات أو من هاتف
+                  الأندرويد، تمهيد يختصر عليك الوقت والجهد في كل معاملة عمرة.
                 </p>
 
                 <ol className="mt-9 space-y-5">
@@ -332,7 +332,7 @@ export default function HomePage() {
                     <div className="relative aspect-[4/5] overflow-hidden rounded-[24px]">
                       <Image
                         src="/images/tamheed-pocket.jpg"
-                        alt="تطبيق تمهيد TMHEED AUTO لأصحاب مكاتب السفريات"
+                        alt="تطبيق تمهيد TMHEED AUTO لأصحاب مكاتب السفريات — قسم العمرة"
                         fill
                         sizes="(max-width: 1024px) 100vw, 420px"
                         className="object-cover"
@@ -342,7 +342,7 @@ export default function HomePage() {
                           تمهيد معك في المكتب والهاتف
                         </span>
                         <p className="mt-2.5 font-display font-bold text-sm sm:text-[15px] leading-snug">
-                          أتمتة مكاتب السفريات بلمسة زر
+                          أتمتة قسم العمرة لمكاتب السفريات بلمسة زر
                         </p>
                       </div>
                     </div>
@@ -376,7 +376,7 @@ export default function HomePage() {
               <div className="lg:col-span-7 text-center lg:text-right flex flex-col items-center lg:items-start text-white">
                 <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-display font-bold text-brand-mint backdrop-blur-sm border border-white/20">
                   <Sparkles className="w-4 h-4" />
-                  <span>جاهز لتطوير عمل مكتبك؟</span>
+                  <span>جاهز لتطوير قسم العمرة في مكتبك؟</span>
                 </span>
 
                 <h2 className="mt-5 font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.6rem] leading-tight">
@@ -387,9 +387,9 @@ export default function HomePage() {
                 </h2>
 
                 <p className="mt-4 max-w-xl text-base leading-relaxed text-white/90">
-                  اختر نسخة الكمبيوتر للعمل من المكتب أو ملف تطبيق الأندرويد
-                  المباشر، أو امسح رمز QR بكاميرا هاتفك لتحميل تطبيق الأندرويد
-                  مباشرة.
+                  اختر نسخة الكمبيوتر لمكتب السفريات أو ملف تطبيق الأندرويد
+                  المباشر لتشغيل أتمتة قسم العمرة، أو امسح رمز QR بكاميرا هاتفك
+                  للتحميل السريع.
                 </p>
 
                 <div className="mt-8 w-full flex justify-center lg:justify-start">
@@ -421,7 +421,7 @@ export default function HomePage() {
             <div className="flex flex-col items-center md:items-start gap-1.5">
               <TamheedLogo variant="brand" size="sm" />
               <p className="text-xs font-medium text-ink-muted">
-                أتمتة أعمال مكاتب السفريات بلمسة زر
+                أتمتة قسم العمرة في مكاتب السفريات بلمسة زر
               </p>
             </div>
 
