@@ -7,16 +7,16 @@ import { AndroidIcon, DesktopIcon } from "./StoreIcons";
 type DetectedOS = "android" | "desktop" | "other";
 
 interface SmartDownloadButtonsProps {
-  desktopAppUrl: string;
-  androidAppUrl: string;
+  hasDesktopApp: boolean;
+  hasAndroidApp: boolean;
   theme?: "light" | "dark";
   align?: "start" | "center";
   showPlayProtectHint?: boolean;
 }
 
 export function SmartDownloadButtons({
-  desktopAppUrl,
-  androidAppUrl,
+  hasDesktopApp,
+  hasAndroidApp,
   theme = "light",
   align = "start",
   showPlayProtectHint = false,
@@ -59,7 +59,8 @@ export function SmartDownloadButtons({
   const platforms = [
     {
       key: "desktop" as const,
-      url: desktopAppUrl,
+      available: hasDesktopApp,
+      href: "/download?platform=desktop",
       topCaption: "نسخة الكمبيوتر • Desktop",
       mainTitle: "تحميل للكمبيوتر",
       platformLabel: "نسخة سطح المكتب (Desktop)",
@@ -69,7 +70,8 @@ export function SmartDownloadButtons({
     },
     {
       key: "android" as const,
-      url: androidAppUrl,
+      available: hasAndroidApp,
+      href: "/download",
       topCaption: "تحميل مباشر • Android APK",
       mainTitle: "تحميل للأندرويد",
       platformLabel: "تطبيق الأندرويد (APK)",
@@ -126,13 +128,12 @@ export function SmartDownloadButtons({
 
           const baseClass = `group relative inline-flex items-center justify-center sm:justify-start gap-3 rounded-2xl px-5 py-3.5 min-w-[236px] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ${platform.buttonClass}`;
 
-          if (platform.url) {
+          if (platform.available) {
             return (
               <a
                 key={platform.key}
-                href={platform.url}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={platform.href}
+                download
                 className={baseClass}
               >
                 {content}

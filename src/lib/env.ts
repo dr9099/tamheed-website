@@ -1,6 +1,9 @@
 export interface AppConfig {
   desktopAppUrl: string;
   androidAppUrl: string;
+  desktopFilename: string;
+  androidFilename: string;
+  githubToken: string;
   siteUrl: string;
   socials: {
     instagram: string;
@@ -11,9 +14,13 @@ export interface AppConfig {
   contactEmail: string;
 }
 
-function cleanUrl(value?: string): string {
+function cleanString(value?: string): string {
   if (!value) return "";
-  const trimmed = value.trim();
+  return value.trim();
+}
+
+function cleanUrl(value?: string): string {
+  const trimmed = cleanString(value);
   if (!trimmed || trimmed === "#") return "";
   return trimmed;
 }
@@ -36,7 +43,9 @@ export function getAppConfig(): AppConfig {
     process.env.ANDROID_APP_URL ||
       process.env.NEXT_PUBLIC_ANDROID_APP_URL ||
       process.env.ANDROID_APK_URL ||
-      process.env.NEXT_PUBLIC_ANDROID_APK_URL
+      process.env.NEXT_PUBLIC_ANDROID_APK_URL ||
+      process.env.APK_DOWNLOAD_URL ||
+      process.env.GITHUB_APK_URL
   );
   const siteRaw = cleanUrl(
     process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL
@@ -45,6 +54,11 @@ export function getAppConfig(): AppConfig {
   return {
     desktopAppUrl: isValidHttpUrl(desktopRaw) ? desktopRaw : "",
     androidAppUrl: isValidHttpUrl(androidRaw) ? androidRaw : "",
+    desktopFilename: cleanString(process.env.DESKTOP_APP_FILENAME),
+    androidFilename: cleanString(
+      process.env.ANDROID_APP_FILENAME || process.env.APK_FILENAME
+    ),
+    githubToken: cleanString(process.env.GITHUB_TOKEN),
     siteUrl: isValidHttpUrl(siteRaw) ? siteRaw.replace(/\/+$/, "") : "",
     socials: {
       instagram: cleanUrl(process.env.SOCIAL_INSTAGRAM_URL),

@@ -195,8 +195,8 @@ export default function HomePage() {
 
                 <div className="mt-8 w-full flex flex-col items-center lg:items-start gap-4">
                   <SmartDownloadButtons
-                    desktopAppUrl={config.desktopAppUrl}
-                    androidAppUrl={config.androidAppUrl}
+                    hasDesktopApp={Boolean(config.desktopAppUrl)}
+                    hasAndroidApp={Boolean(config.androidAppUrl)}
                     theme="light"
                     align="start"
                     showPlayProtectHint
@@ -394,8 +394,8 @@ export default function HomePage() {
 
                 <div className="mt-8 w-full flex justify-center lg:justify-start">
                   <SmartDownloadButtons
-                    desktopAppUrl={config.desktopAppUrl}
-                    androidAppUrl={config.androidAppUrl}
+                    hasDesktopApp={Boolean(config.desktopAppUrl)}
+                    hasAndroidApp={Boolean(config.androidAppUrl)}
                     theme="dark"
                     align="start"
                     showPlayProtectHint

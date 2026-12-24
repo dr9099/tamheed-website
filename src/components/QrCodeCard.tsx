@@ -14,7 +14,7 @@ export function QrCodeCard({ siteUrl = "" }: QrCodeCardProps) {
   useEffect(() => {
     let active = true;
     const baseUrl = siteUrl || window.location.origin;
-    const targetUrl = `${baseUrl.replace(/\/+$/, "")}/download?platform=android`;
+    const targetUrl = `${baseUrl.replace(/\/+$/, "")}/download`;
 
     QRCode.toString(targetUrl, {
       type: "svg",
