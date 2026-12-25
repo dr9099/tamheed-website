@@ -16,6 +16,7 @@ import { SmartDownloadButtons } from "@/components/SmartDownloadButtons";
 import { QrCodeCard } from "@/components/QrCodeCard";
 import { PhoneShowcase } from "@/components/PhoneShowcase";
 import { AndroidInstallGuide } from "@/components/AndroidInstallGuide";
+import { VisitTracker } from "@/components/VisitTracker";
 import {
   FacebookIcon,
   InstagramIcon,
@@ -95,6 +96,7 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f9fdfd] text-ink">
+      <VisitTracker />
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-brand/10 bg-white/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8 h-18 py-3">

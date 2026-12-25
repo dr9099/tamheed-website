@@ -1,4 +1,5 @@
-import { NextRequest, NextResponse } from "next/server";
+import { after, NextRequest, NextResponse } from "next/server";
+import { recordDownload } from "@/lib/analytics";
 import { getAppConfig } from "@/lib/env";
 
 export const dynamic = "force-dynamic";
@@ -90,6 +91,19 @@ function isGitHubApiOrWebHost(sourceUrl: string): boolean {
   } catch {
     return false;
   }
+}
+
+function shouldCountDownload(
+  method: "GET" | "HEAD",
+  status: number,
+  rangeHeader: string | null
+): boolean {
+  if (method !== "GET") return false;
+  if (status === 200) return true;
+  if (status === 206 && rangeHeader && /^\s*bytes=0-/i.test(rangeHeader)) {
+    return true;
+  }
+  return false;
 }
 
 async function cancelUpstreamBody(response: Response): Promise<void> {
@@ -302,6 +316,12 @@ async function handleDownload(
     return new Response(null, {
       status: upstream.status,
       headers: responseHeaders,
+    });
+  }
+
+  if (shouldCountDownload(method, upstream.status, rangeHeader)) {
+    after(async () => {
+      await recordDownload(platform);
     });
   }
 
